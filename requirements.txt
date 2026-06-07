@@ -1,0 +1,5 @@
+# Web Framework for UI
+streamlit>=1.32.0
+
+# Optional: Watchdog for faster local development in VS Code
+watchdog>=4.0.0

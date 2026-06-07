@@ -1,0 +1,51 @@
+# =========================
+# 1. Python Caches
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# 2. Virtual Environments
+# =========================
+venv/
+env/
+.venv/
+.env
+
+# =========================
+# 3. IDEs & Editors
+# =========================
+# VS Code
+.vscode/
+*.code-workspace
+# PyCharm / IntelliJ
+.idea/
+
+# =========================
+# 4. OS Generated Files
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# 5. Streamlit & Web
+# =========================
+.streamlit/
+*.log
+
+# =========================
+# 6. Project Generated Outputs
+# =========================
+# Ignore downloaded binaries and keys from user testing to avoid bloating the repo.
+# (Note: We still want to track the 'sample_data/' folder for our portfolio!)
+compressed_payload.bin
+decoder_key.json
+recovered_document.txt
